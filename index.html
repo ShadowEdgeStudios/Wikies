@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadow Edge | Wiki</title>
+<meta name="description" content="Official Shadow Edge Wiki and community portal.">
+<meta property="og:title" content="Shadow Edge | Wiki">
+<meta property="og:description" content="Official Shadow Edge Wiki and community portal.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://YOUR-DOMAIN/shadow-logo.png">
+<meta property="og:image:alt" content="Shadow Edge logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shadow Edge | Wiki">
+<meta name="twitter:description" content="Official Shadow Edge Wiki and community portal.">
+<meta name="twitter:image" content="https://YOUR-DOMAIN/shadow-logo.png">
+<link rel="icon" type="image/png" href="shadow-logo.png">
+<style>
+:root{--bg:#070914;--panel:rgba(17,22,44,.58);--panel2:rgba(28,34,65,.72);--line:rgba(157,171,255,.22);--text:#f4f6ff;--muted:#a5acc8;--accent:#8a7cff;--shadow:0 18px 55px rgba(0,0,0,.38);--cyan:#69e8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 18% 0%,rgba(72,64,160,.25),transparent 38%),radial-gradient(ellipse at 85% 35%,rgba(26,121,160,.15),transparent 35%),var(--bg);font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+/* Winter atmosphere — keeps the original indigo/cyan palette */
+body:after{content:"";position:fixed;inset:-12% 0 0;z-index:1;pointer-events:none;opacity:.42;background-image:radial-gradient(3px 3px at 8% 18%,rgba(235,247,255,.9) 50%,transparent 60%),radial-gradient(2px 2px at 22% 64%,rgba(210,235,255,.85) 50%,transparent 60%),radial-gradient(3px 3px at 43% 32%,rgba(255,255,255,.8) 50%,transparent 60%),radial-gradient(2px 2px at 68% 76%,rgba(210,235,255,.8) 50%,transparent 60%),radial-gradient(3px 3px at 86% 22%,rgba(255,255,255,.85) 50%,transparent 60%),radial-gradient(2px 2px at 94% 52%,rgba(210,235,255,.8) 50%,transparent 60%);background-size:320px 320px;animation:winter-drift 18s linear infinite}
+@keyframes winter-drift{from{transform:translateY(-2%)}to{transform:translateY(12%)}}
+.card,.creator{background-image:linear-gradient(145deg,rgba(35,42,76,.68),rgba(12,16,34,.68)),linear-gradient(180deg,rgba(220,240,255,.035),transparent 42%)}
+.card:after{box-shadow:0 0 12px rgba(105,232,255,.35)}
+.eyebrow:after{content:" ❄";letter-spacing:0;color:#d9f6ff}
+@media(prefers-reduced-motion:reduce){body:after{animation:none}}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);background:rgba(7,9,20,.72);border-bottom:1px solid var(--line)}nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:800;letter-spacing:.6px}.crest{width:48px;height:48px;border-radius:50%;padding:4px;border:1px solid rgba(126,224,255,.8);display:grid;place-items:center;background:linear-gradient(135deg,rgba(109,91,255,.38),rgba(69,224,255,.12));box-shadow:0 0 22px rgba(101,123,255,.35),inset 0 0 12px rgba(255,255,255,.12)}.crest img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%;border:2px solid rgba(255,255,255,.72)}
+.navlinks{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:14px}.navlinks a{transition:color .2s,text-shadow .2s}.navlinks a:hover{color:#fff;text-shadow:0 0 14px var(--cyan)}.lang-btn{background:rgba(125,112,255,.16);border:1px solid rgba(151,145,255,.55);border-radius:999px;color:#fff;padding:9px 14px;font-size:12px;cursor:pointer;transition:.25s}.lang-btn:hover{box-shadow:0 0 20px rgba(126,112,255,.5);background:rgba(125,112,255,.3)}
+.hero{padding:105px 0 70px;text-align:center}.eyebrow{color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:5px;text-transform:uppercase;margin-bottom:20px;text-shadow:0 0 18px rgba(105,232,255,.5)}h1{font-size:clamp(48px,8vw,88px);line-height:.98;margin:0 0 22px;letter-spacing:-3px;background:linear-gradient(100deg,#fff 15%,#b5baff 52%,#73eaff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 45px rgba(125,112,255,.12)}.hero p{max-width:650px;margin:0 auto;color:var(--muted);line-height:1.75}.owner{display:block;color:#dfe4ff;font-size:14px;letter-spacing:.5px;margin-top:12px;font-weight:700}.ornament{margin:32px auto 0;display:flex;align-items:center;justify-content:center;gap:12px;color:var(--cyan);text-shadow:0 0 15px var(--cyan)}.ornament:before,.ornament:after{content:"";height:1px;width:100px;background:linear-gradient(90deg,transparent,var(--accent))}.ornament:after{background:linear-gradient(90deg,var(--cyan),transparent)}
+section{padding:68px 0}.section-title{text-align:center;margin-bottom:36px}.section-title h2{font-size:clamp(28px,4vw,38px);margin:0 0 12px;letter-spacing:-.7px}.section-title p{margin:0;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card,.creator{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(35,42,76,.68),rgba(12,16,34,.68));border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .32s ease,border-color .32s ease,box-shadow .32s ease}.card{padding:30px;min-height:245px}.card:before,.creator:before,.creator-link:before{content:"";position:absolute;inset:-1px;pointer-events:none;background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.18) 42%,rgba(105,232,255,.12) 48%,transparent 65%);transform:translateX(-130%);transition:transform .7s ease}.card:after{content:"";position:absolute;left:22px;right:22px;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),var(--accent),transparent);opacity:.85}.card:hover,.creator:hover{transform:translateY(-7px);border-color:rgba(105,232,255,.55);box-shadow:0 22px 65px rgba(0,0,0,.48),0 0 28px rgba(105,232,255,.12)}.card:hover:before,.creator:hover:before,.creator-link:hover:before{transform:translateX(130%)}.card h3{font-size:24px;margin:16px 0 10px}.card p{position:relative;color:var(--muted);font-size:14px;line-height:1.7;min-height:45px}.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:12px 17px;border:1px solid rgba(122,221,255,.55);border-radius:999px;color:#f7fbff;background:rgba(93,112,210,.13);font-size:13px;font-weight:700;transition:.25s}.btn:hover{background:rgba(105,232,255,.16);border-color:var(--cyan);box-shadow:0 0 24px rgba(105,232,255,.22);transform:translateY(-2px)}
+.creator{max-width:760px;margin:auto;padding:30px}.creator-links{display:grid;grid-template-columns:1fr 1fr;gap:14px}.creator-link{position:relative;overflow:hidden;padding:22px;background:rgba(8,12,28,.48);border:1px solid var(--line);border-radius:14px;transition:.25s}.creator-link:hover{border-color:rgba(105,232,255,.5);background:rgba(30,38,72,.65);box-shadow:0 0 22px rgba(105,232,255,.1);transform:translateY(-3px)}.creator-link small{display:block;color:var(--muted);margin-bottom:8px}.creator-link strong{color:#fff}.creator-desc{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:8px}footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--muted);background:rgba(7,9,20,.45)}.footer-inner{display:flex;justify-content:space-between;gap:20px}.footer-inner strong{color:#fff}
+/* Release is intentionally the first content section */#release{padding:28px 0 24px}#release .section-title{margin-bottom:22px}#release .release-card{max-width:760px;margin:auto;min-height:0;display:flex;align-items:center;gap:22px;padding:24px}#release .release-mark{flex:0 0 86px;width:86px;height:86px;border-radius:50%;padding:6px;border:1px solid rgba(105,232,255,.8);background:linear-gradient(135deg,rgba(124,105,255,.42),rgba(105,232,255,.14));box-shadow:0 0 28px rgba(105,232,255,.2),inset 0 0 18px rgba(255,255,255,.1)}#release .release-mark img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid rgba(255,255,255,.8)}#release .release-copy{flex:1}#release .release-copy h3{margin:0 0 8px;font-size:25px}#release .release-copy p{margin:0;min-height:0}#release .release-card .btn{margin-top:14px}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.creator-links{grid-template-columns:1fr}.navlinks{display:none}.hero{padding-top:75px}.footer-inner{flex-direction:column}#release .release-card{align-items:flex-start;gap:16px;padding:20px}#release .release-mark{width:64px;height:64px;flex-basis:64px}#release .release-copy h3{font-size:21px}}@media(max-width:480px){#release .release-card{flex-direction:column}#release .release-mark{align-self:flex-start}.container{width:min(100% - 28px,1120px)}}
+
+/* Full monochrome palette: every UI accent, glow and glass surface is black/white */
+:root{--bg:#050505;--panel:rgba(20,20,20,.62);--panel2:rgba(34,34,34,.76);--line:rgba(255,255,255,.24);--text:#fff;--muted:#bdbdbd;--accent:#fff;--cyan:#fff;--shadow:0 18px 55px rgba(0,0,0,.55)}
+body{background:radial-gradient(ellipse at 18% 0%,rgba(255,255,255,.09),transparent 38%),radial-gradient(ellipse at 85% 35%,rgba(255,255,255,.045),transparent 35%),var(--bg)}
+header{background:rgba(5,5,5,.78)}
+.card,.creator{background-image:linear-gradient(145deg,rgba(42,42,42,.72),rgba(10,10,10,.78)),linear-gradient(180deg,rgba(255,255,255,.05),transparent 42%)}
+.crest{border-color:rgba(255,255,255,.8);background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.04));box-shadow:0 0 22px rgba(255,255,255,.14),inset 0 0 12px rgba(255,255,255,.12)}
+.navlinks a:hover{color:#fff;text-shadow:0 0 14px rgba(255,255,255,.7)}
+.lang-btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}.lang-btn:hover{box-shadow:0 0 20px rgba(255,255,255,.2);background:rgba(255,255,255,.2)}
+.eyebrow{color:#fff;text-shadow:0 0 18px rgba(255,255,255,.25)}
+h1{background:linear-gradient(100deg,#fff 15%,#d7d7d7 52%,#fff);-webkit-background-clip:text;background-clip:text;text-shadow:0 0 45px rgba(255,255,255,.08)}
+.ornament{color:#fff;text-shadow:0 0 15px rgba(255,255,255,.6)}.ornament:before,.ornament:after{background:linear-gradient(90deg,transparent,#fff)}.ornament:after{background:linear-gradient(90deg,#fff,transparent)}
+.card:after{background:linear-gradient(90deg,transparent,#fff,transparent)}
+.card:before,.creator:before,.creator-link:before{background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.2) 45%,rgba(255,255,255,.08) 50%,transparent 65%)}
+.card:hover,.creator:hover{border-color:rgba(255,255,255,.6);box-shadow:0 22px 65px rgba(0,0,0,.55),0 0 28px rgba(255,255,255,.08)}
+.btn{border-color:rgba(255,255,255,.58);color:#fff;background:rgba(255,255,255,.08)}.btn:hover{background:rgba(255,255,255,.16);border-color:#fff;box-shadow:0 0 24px rgba(255,255,255,.18)}
+.creator-link:hover{border-color:rgba(255,255,255,.55);background:rgba(45,45,45,.65);box-shadow:0 0 22px rgba(255,255,255,.08)}
+#release .release-mark{border-color:rgba(255,255,255,.8);background:linear-gradient(135deg,rgba(255,255,255,.24),rgba(255,255,255,.05));box-shadow:0 0 28px rgba(255,255,255,.14),inset 0 0 18px rgba(255,255,255,.1)}
+footer{background:rgba(5,5,5,.5)}
+</style>
+</head>
+<body>
+<header>
+<div class="container"><nav>
+<a class="brand" href="#home"><span class="crest"><img src="shadow-logo.png" alt="Shadow Edge"></span><span>Shadow Edge</span></a>
+<div class="navlinks">
+<a href="#release">Release</a>
+<a href="#community" data-i18n="navCommunity">Community</a>
+<a href="#creator" data-i18n="navCreator">Creator</a>
+<a href="#game" data-i18n="navGame">Game</a>
+<button class="lang-btn" id="langBtn" type="button">RU / EN</button>
+</div>
+</nav></div>
+</header>
+<main id="home">
+<section class="hero"><div class="container">
+<div class="eyebrow">Shadow Edge</div>
+<p data-i18n="heroText">Официальный портал сообщества игры. Здесь собраны основные ссылки на Discord, Roblox-сообщество и страницу игры.</p>
+<div class="owner">Owner HopchikForLife</div>
+<div class="ornament">✦</div>
+</div></section>
+<section id="release"><div class="container"><div class="section-title"><h2>Release</h2><p>Latest release — The Battlegrounds X</p></div><article class="card release-card"><div class="release-mark"><img src="shadow-logo.png" alt="Shadow Edge logo"></div><div class="release-copy"><h3>The Battlegrounds X</h3><p>Открыть игру и присоединиться к сражению в Roblox.</p><a class="btn" href="https://www.roblox.com/games/105120761572110/The-Battlegrounds-X" target="_blank" rel="noopener">Play on Roblox ↗</a></div></article></div></section>
+<section id="community"><div class="container">
+<div class="section-title"><h2 data-i18n="communityTitle">Community</h2><p data-i18n="communityText">Присоединяйся к сообществу Shadow Edge.</p></div>
+<div class="cards">
+<article class="card"><h3 data-i18n="discordTitle">Discord Server</h3><p data-i18n="discordText">Основной сервер Shadow Edge для общения и новостей.</p><a class="btn" href="https://discord.gg/shadowedge" target="_blank" rel="noopener"><span data-i18n="openDiscord">Open Discord</span> ↗</a></article>
+<article class="card"><h3 data-i18n="robloxTitle">Roblox Group</h3><p data-i18n="robloxText">Официальное сообщество Shadow Edge в Roblox.</p><a class="btn" href="https://www.roblox.com/communities/174697800/Shadow-Edge-Studios#!/about" target="_blank" rel="noopener"><span data-i18n="openGroup">Open Group</span> ↗</a></article>
+<article class="card" id="game"><h3 data-i18n="gameTitle">The Battlegrounds X</h3><p data-i18n="gameText">Перейти непосредственно на страницу игры в Roblox.</p><a class="btn" href="https://www.roblox.com/games/105120761572110/The-Battlegrounds-X" target="_blank" rel="noopener"><span data-i18n="play">Play on Roblox</span> ↗</a></article>
+</div></div></section>
+<section id="creator"><div class="container">
+<div class="section-title"><h2 data-i18n="creatorTitle">Creator</h2><p data-i18n="creatorText">Ссылки создателя и дополнительные ресурсы.</p></div>
+<div class="creator"><div class="creator-links">
+<a class="creator-link" href="https://discord.gg/K5NN64CmwF" target="_blank" rel="noopener"><small data-i18n="subServer">SUB SERVER CREATOR</small><strong>Dinastiya ↗</strong><span class="creator-desc" data-i18n="creatorDesc">Сервер создателя сайта, самый приятный для общения</span></a>
+<a class="creator-link" href="https://yutafactatised-spec.github.io/YutaBio/" target="_blank" rel="noopener"><small data-i18n="bioCreator">BIOCREATOR</small><strong data-i18n="yutaBio">Yuta Bio ↗</strong></a>
+</div></div></div></section>
+</main>
+<footer><div class="container footer-inner"><div>Creator <strong>Yuta</strong></div><div>OOO <strong>"VcmLove"</strong></div></div></footer>
+<div id="snowflakes" aria-hidden="true"></div>
+<script>
+const snowLayer=document.getElementById("snowflakes");
+for(let i=0;i<75;i++){const flake=document.createElement("span");flake.className="snowflake";flake.textContent=Math.random()>.55?"❄":"•";flake.style.left=(Math.random()*100)+"%";flake.style.setProperty("--size",(Math.random()*10+7)+"px");flake.style.setProperty("--duration",(Math.random()*12+9)+"s");flake.style.setProperty("--delay",(-Math.random()*20)+"s");flake.style.setProperty("--drift",(Math.random()*160-80)+"px");snowLayer.appendChild(flake)}
+const translations={
+ru:{navCommunity:'Community',navCreator:'Creator',navGame:'Game',heroText:'Официальный портал сообщества игры. Здесь собраны основные ссылки на Discord, Roblox-сообщество и страницу игры.',communityTitle:'Community',communityText:'Присоединяйся к сообществу Shadow Edge.',discordTitle:'Discord Server',discordText:'Основной сервер Shadow Edge для общения и новостей.',openDiscord:'Open Discord',robloxTitle:'Roblox Group',robloxText:'Официальное сообщество Shadow Edge в Roblox.',openGroup:'Open Group',gameTitle:'The Battlegrounds X',gameText:'Перейти непосредственно на страницу игры в Roblox.',play:'Play on Roblox',creatorTitle:'Creator',creatorText:'Ссылки создателя и дополнительные ресурсы.',subServer:'SUB SERVER CREATOR',creatorDesc:'Сервер создателя сайта, самый приятный для общения',bioCreator:'BIOCREATOR',yutaBio:'Yuta Bio ↗'},
+en:{navCommunity:'Community',navCreator:'Creator',navGame:'Game',heroText:'Official community portal for the game. Find the main links to Discord, the Roblox community, and the game page here.',communityTitle:'Community',communityText:'Join the Shadow Edge community.',discordTitle:'Discord Server',discordText:'The main Shadow Edge server for chat and news.',openDiscord:'Open Discord',robloxTitle:'Roblox Group',robloxText:'The official Shadow Edge community on Roblox.',openGroup:'Open Group',gameTitle:'The Battlegrounds X',gameText:'Go directly to the game page on Roblox.',play:'Play on Roblox',creatorTitle:'Creator',creatorText:'Creator links and additional resources.',subServer:'SUB SERVER CREATOR',creatorDesc:'The site creator’s server, the most pleasant place to chat',bioCreator:'BIOCREATOR',yutaBio:'Yuta Bio ↗'}};
+let lang=localStorage.getItem('shadowLang')||'ru';
+function setLanguage(next){lang=next;document.documentElement.lang=lang;document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.textContent=translations[lang][key]});document.getElementById('langBtn').textContent=lang==='ru'?'RU / EN':'EN / RU';localStorage.setItem('shadowLang',lang)}
+document.getElementById('langBtn').addEventListener('click',()=>setLanguage(lang==='ru'?'en':'ru'));setLanguage(lang);
+</script>
+
+<style>
+/* White winter edition: pure white page with monochrome snowfall */
+:root{--bg:#fff;--panel:rgba(255,255,255,.78);--panel2:rgba(248,248,248,.92);--line:rgba(0,0,0,.16);--text:#111;--muted:#555;--accent:#111;--cyan:#111;--shadow:0 18px 48px rgba(0,0,0,.08)}
+body{color:#111;background:#fff!important}
+body:before{background-image:linear-gradient(rgba(0,0,0,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.025) 1px,transparent 1px)}
+body:after{opacity:.55;background-image:radial-gradient(3px 3px at 8% 18%,rgba(90,90,90,.5) 50%,transparent 60%),radial-gradient(2px 2px at 22% 64%,rgba(130,130,130,.5) 50%,transparent 60%),radial-gradient(3px 3px at 43% 32%,rgba(70,70,70,.4) 50%,transparent 60%),radial-gradient(2px 2px at 68% 76%,rgba(120,120,120,.5) 50%,transparent 60%),radial-gradient(3px 3px at 86% 22%,rgba(90,90,90,.45) 50%,transparent 60%),radial-gradient(2px 2px at 94% 52%,rgba(130,130,130,.5) 50%,transparent 60%)}
+header{background:rgba(255,255,255,.82);border-color:rgba(0,0,0,.12)}
+.navlinks a:hover{color:#000;text-shadow:0 0 12px rgba(0,0,0,.18)}
+.lang-btn{background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.35);color:#111}.lang-btn:hover{background:#eee;box-shadow:0 0 18px rgba(0,0,0,.12)}
+h1{background:linear-gradient(100deg,#111 15%,#666 52%,#111);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.eyebrow,.ornament{color:#222;text-shadow:none}
+.owner{color:#222}
+.ornament:before,.ornament:after{background:linear-gradient(90deg,transparent,#777)}.ornament:after{background:linear-gradient(90deg,#777,transparent)}
+.card,.creator{background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(245,245,245,.78));border-color:rgba(0,0,0,.15);box-shadow:0 15px 40px rgba(0,0,0,.07)}
+.card:after{background:linear-gradient(90deg,transparent,#555,transparent)}
+.card:before,.creator:before,.creator-link:before{background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.9) 45%,rgba(210,210,210,.35) 50%,transparent 65%)}
+.card:hover,.creator:hover{border-color:rgba(0,0,0,.42);box-shadow:0 22px 55px rgba(0,0,0,.13),0 0 20px rgba(0,0,0,.05)}
+.btn{color:#111;background:rgba(255,255,255,.75);border-color:rgba(0,0,0,.42)}.btn:hover{color:#000;background:#f1f1f1;border-color:#111;box-shadow:0 0 20px rgba(0,0,0,.12)}
+.creator-link{background:rgba(255,255,255,.72);border-color:rgba(0,0,0,.15)}.creator-link strong{color:#111}.creator-link:hover{border-color:#555;background:#f7f7f7;box-shadow:0 0 20px rgba(0,0,0,.08)}
+#release .release-mark{border-color:#555;background:linear-gradient(135deg,rgba(0,0,0,.08),rgba(255,255,255,.9));box-shadow:0 0 22px rgba(0,0,0,.1),inset 0 0 14px rgba(255,255,255,.9)}
+footer{background:rgba(255,255,255,.8);border-color:rgba(0,0,0,.12)}footer .footer-inner strong{color:#111}
+#snowflakes{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.snowflake{position:absolute;top:-12px;color:#777;opacity:.72;font-size:var(--size);text-shadow:0 0 3px rgba(0,0,0,.12);animation:snow-fall var(--duration) linear var(--delay) infinite;will-change:transform}
+@keyframes snow-fall{0%{transform:translate3d(0,-5vh,0) rotate(0)}100%{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.snowflake{animation:none;display:none}}
+</style>
+
+</body>
+</html>
